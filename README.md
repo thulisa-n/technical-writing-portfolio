@@ -24,5 +24,5 @@ This portfolio highlights my work in bridging complex engineering logic with cle
 ---
 
 ## ✒️ Documentation Philosophy
-* **Framework:** I align my writing with the **Diátaxis** framework (distinguishing between Tutorials, How-to guides, Reference, and Explanation).
+* **Framework:** I follow a modular approach to content, ensuring a clear distinction between hands-on tutorials and technical reference material. This separation is key to my "automation-first" philosophy; it allows me to automate the generation of reference docs directly from code while I focus my manual writing on high-level guides that help users understand the "why" behind the logic.
 * **Process:** My background as a QA Automation Engineer ensures that my documentation is treated with the same rigor as source code—testable, traceable, and accurate.
