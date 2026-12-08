@@ -5,15 +5,15 @@ This portfolio highlights my work in bridging complex engineering logic with cle
 ## Featured Project: Postground AI (Demo)
 *An AI-powered documentation system that analyzes codebases to generate structured, publish-ready content with a QA accuracy gate.*
 
-* **[Link to Demo Video]** *([Watch Video](https://drive.google.com/file/d/1zI7_hmvwo7pqQgvEgMjaH8VxobjTKqi9/view?usp=sharing))*
+* [Watch Video](https://drive.google.com/file/d/1zI7_hmvwo7pqQgvEgMjaH8VxobjTKqi9/view?usp=sharing)
 
 ---
 
 ## Documentation Examples (Live Repositories)
 
-### 1. CertGuard Engine (pki-compliance-gate)
-**Focus:** Translating high-level PKI and regulatory requirements into "Policy-as-Code."
-* **Documentation Highlight:** [View README & Architecture](https://github.com/thulisa-n/pki-compliance-gate)
+### 1. Neakam (pki-compliance-gate)
+**Focus:** Supports evidence for TLS/certificate readiness.
+* **Documentation Highlight:** [View README & Architecture](https://github.com/neakam/pki-compliance-gate)
 * **Writing Style:** Technical specifications, security standards, and installation guides.
 
 ### 2. QAP AI QA Orchestrator
